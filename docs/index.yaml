@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  dadosfake-helm:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-04-07T23:58:16.969704515-03:00"
+    description: Minha aplicação de exemplo - SpringBoot - Dados fake
+    digest: 439c5566a518734cc976662cc2964b0a72d3362be9fb87d55cfa61f891d6eb52
+    name: dadosfake-helm
+    type: application
+    urls:
+    - dadosfake-helm-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-04-07T23:58:16.96935787-03:00"

@@ -1,0 +1,6 @@
+app:
+  image:
+    repository: "javaaurelio/dadosfake_web_springboot"
+    tag: "latest"
+  replicas: 2
+  porta: 8080
